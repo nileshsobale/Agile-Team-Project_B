@@ -3,13 +3,13 @@
 This project is developed as part of an Agile practical assignment to understand team
 collaboration and version control.
 ## Team Members
-- Student x
-- Student y
-- Student z
+- Student m
+- Student n
+- Student o
 ## Tools Used
-- python
-- C++
-- DBMS
+- c Lang
+- c++
+- DS
 ## Branching Strategy
 - main: stable code
 - feature branches: individual features
