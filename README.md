@@ -12,4 +12,4 @@ collaboration and version control.
 - JAVA
 ## Branching Strategy
 - main: stable code
-- feature Dashboard: All features
+- feature Dashboard: All features.
