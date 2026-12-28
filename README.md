@@ -1,2 +1,10 @@
-# Agile-Team-Project_B
-Mini project for Agile practical of batch b
+## Team Members
+- Student E
+- Student F
+- Student G
+## Tools Use
+- HTML
+- CSS
+## Branching Strategy
+- feature dashboard: for dashboard content
+  
